@@ -1,2 +1,9 @@
 Gait/csv_output/
 Gait/csv_output1/
+Tappy/Tappy_Data
+Tappy/Users
+Tappy/SHA256SUMS.txt
+Tappy/finalmml.ipynb
+Tappy/predicting-parkinson-s-disease-from-keyboard-data.ipynb
+Tappy/generate_notebook.py
+Tappy/__pycache__
